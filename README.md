@@ -24,9 +24,16 @@ Those old texture packs were made for emulators (Mupen64 / Project64) and **don'
 
 ## 📸 What it looks like
 
-Djipi's "Celda" pack repaints *Majora's Mask* in a hand-drawn, cel-shaded **Wind Waker** style — Clock Town, Termina Field, the masks, the works:
+Djipi's "Celda" pack repaints *Majora's Mask* in a hand-drawn, cel-shaded **Wind Waker** style — Clock Town, Termina Field, the masks, the works. These are actual in-game shots of the **converted pack running in 2 Ship 2 Harkinian** (made with this tool):
 
-➡️ **[See Djipi's Celda 2016 for Majora's Mask — screenshots & download »](https://emulationking.com/nintendo/n64/games/zeldamajorasmask/texturepacks/djipi2016celda/)**
+![Clock Town in Djipi's Celda style, running in 2 Ship 2 Harkinian](docs/preview-gameplay.png)
+
+<div align="center">
+  <img src="docs/preview-ranch.png" alt="Romani Ranch, cel-shaded" width="49%">
+  <img src="docs/preview-pirate.png" alt="Pirates' Fortress, cel-shaded" width="49%">
+</div>
+
+➡️ **[See more of Djipi's Celda 2016 for Majora's Mask — screenshots & download »](https://emulationking.com/nintendo/n64/games/zeldamajorasmask/texturepacks/djipi2016celda/)**
 
 ---
 
