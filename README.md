@@ -90,10 +90,10 @@ It'll adapt every command to your exact setup, fix classic snags like `'python' 
 
 ## 📊 What to expect (honest numbers)
 
-Because Rice packs and 2 Ship 2 Harkinian identify textures in totally different ways, **not every texture transfers — and that's expected, not a failure:**
+Because Rice packs and 2 Ship 2 Harkinian identify textures in totally different ways, **not every texture transfers — and that's expected, not a failure.** Verified in-game with Djipi's Celda 2016 MM pack against 2Ship 4.0.2 (NTSC-U 1.0 ROM):
 
-- ✅ A large share of the pack's textures convert and show up in-game (Link, NPCs, masks, items, the overworld, UI, and dungeons). *(The sister OoT tool lands ~62% — MM numbers will vary by pack.)*
-- ❌ The rest can't be matched — they have no counterpart in 2Ship's game data, so those spots simply stay vanilla.
+- ✅ **85%** of the pack's textures converted (5,614 of 6,528) and **7,656 base-game textures** got replaced — the title screen, Clock Town, Romani Ranch, NPCs, UI, the works. *(Even better than the sister OoT tool's ~62%.)*
+- ❌ Roughly **15%** can't be matched — they have no counterpart in 2Ship's game data, so those spots simply stay vanilla.
 - 📄 The script writes **`unmatched_rice.csv`** (everything that *didn't* make it) and **`matched.csv`** (everything that *did*) — so there's no mystery about what landed where.
 
 ---
