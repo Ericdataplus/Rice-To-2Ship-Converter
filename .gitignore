@@ -1,0 +1,53 @@
+# ============================================================
+#  2 Ship 2 Harkinian / N64 game assets — COPYRIGHTED, never commit
+# ============================================================
+*.o2r
+*.otr
+*.z64
+*.n64
+*.v64
+*.rom
+*.zip
+*.7z
+*.rvz
+*.iso
+*.tgc
+
+# ============================================================
+#  Rice texture packs — the artist's artwork (large, not ours to redistribute)
+# ============================================================
+celda_rice/
+*_rice/
+# any extracted Rice pack folder of dumped PNGs
+ZELDA MAJORA'S MASK/
+THE MASK OF MUJURA/
+*.png
+# ...but DO keep any README preview screenshots
+!docs/*.png
+
+# ============================================================
+#  Generated reports / build output
+# ============================================================
+unmatched_rice.csv
+matched.csv
+errors.csv
+*_output.o2r
+*_baseline*
+
+# ============================================================
+#  Python
+# ============================================================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ============================================================
+#  OS / editor junk
+# ============================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
